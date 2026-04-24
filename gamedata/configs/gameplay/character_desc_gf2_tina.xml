@@ -17,7 +17,7 @@
     <visual>actors\gf2_tina\voymastina</visual>
     <supplies>
     [spawn] \n
-    wpn_ak103 \n
+    wpn_ak103_tina \n
     ammo_7.62x39 = 6 \n
 #include "gameplay\supplies\character_items.xml"
 #include "gameplay\supplies\character_food.xml"
